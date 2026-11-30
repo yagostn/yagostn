@@ -18,7 +18,7 @@ Atualmente, atuo como CEO, cofundador e engenheiro de software da NívelSofts, c
 Meu propósito é transformar desafios empresariais em soluções digitais eficientes, seguras e escaláveis, unindo engenharia, estratégia de produto e inovação.
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:8B949E,100:0D1117&section=header" width="100%" alt="divisor" /><!-- ═══════════════════════════════════════════════════════════════ --><!--                        TECNOLOGIAS                              --><!-- ═══════════════════════════════════════════════════════════════ -->⚡ Stack & Tecnologias
 <div align="center"><img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,tailwind,nodejs,nestjs,express,cs,dotnet,python,fastapi,flutter,dart,postgres,supabase,prisma,firebase,docker,git,github,figma,vercel&perline=10&theme=dark" alt="stack completa" /></div>
-<details open>
+<details>
 <summary><b>&nbsp;🎨 Front-End</b></summary>
 <br />
 <div align="center"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,tailwind&theme=dark" alt="front-end" /></div>
@@ -104,22 +104,16 @@ de decisão.
 </ul><img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:8B949E,100:0D1117&section=header" width="100%" alt="divisor" /><!-- ═══════════════════════════════════════════════════════════════ --><!--                     ÁREAS DE ATUAÇÃO                            --><!-- ═══════════════════════════════════════════════════════════════ -->🎯 Áreas de atuação
 <table>
 <tr>
-<td width="33%" align="center" valign="top"><h3>🌐 Web</h3><img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts&theme=dark" alt="web" />
-React · Next.js · Angular 
- TypeScript · Tailwind 
- UI/UX ·
-Performance
+<td width="33%" align="center" valign="top"><h3>🌐 Web</h3><p><img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts&theme=dark" alt="web" /></p>
+<p>React · Next.js · Angular <br /> TypeScript · Tailwind <br /> UI/UX ·
+Performance</p>
 </td>
-<td width="33%" align="center" valign="top"><h3>⚙️ Back-End</h3><img src="https://skillicons.dev/icons?i=nodejs,nestjs,cs,dotnet,fastapi&theme=dark" alt="back-end" />
-Node.js · NestJS · C# · .NET 
- FastAPI · APIs 
- Integrações ·
-Regras de negócio
+<td width="33%" align="center" valign="top"><h3>⚙️ Back-End</h3><p><img src="https://skillicons.dev/icons?i=nodejs,nestjs,cs,dotnet,fastapi&theme=dark" alt="back-end" /></p>
+<p>Node.js · NestJS · C# · .NET <br /> FastAPI · APIs <br /> Integrações ·
+Regras de negócio</p>
 </td>
-<td width="33%" align="center" valign="top"><h3>🤖 IA & Automação</h3><img src="https://skillicons.dev/icons?i=python,docker,githubactions&theme=dark" alt="ia" />
-Inteligência Artificial 
- Webhooks · WhatsApp API 
- Dashboards
+<td width="33%" align="center" valign="top"><h3>🤖 IA & Automação</h3><p><img src="https://skillicons.dev/icons?i=python,docker,githubactions&theme=dark" alt="ia" /></p>
+<p>Inteligência Artificial <br /> Webhooks · WhatsApp API <br /> Dashboards</p>
 </td>
 </tr>
 </table><img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:8B949E,100:0D1117&section=header" width="100%" alt="divisor" /><!-- ═══════════════════════════════════════════════════════════════ --><!--                       GITHUB STATS                              --><!-- ═══════════════════════════════════════════════════════════════ -->📊 GitHub Analytics
