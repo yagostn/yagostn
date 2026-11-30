@@ -95,7 +95,7 @@ de decisão.
 <p><a href="https://connectainetwork.com.br/"><img src="https://img.shields.io/badge/Website-173B75?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a> <a href="https://www.instagram.com/conecteai.network/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a></p><hr />
 <h3>AJAFS</h3>
 <p><img src="assets/ajafs.png" width="260" alt="AJAFS" /></p>
-<p><strong>Desenvolvedor Web Júnior Full Stack</strong><br /><img src="https://img.shields.io/badge/Atual-2EA043?style=flat-square" alt="Atual" /></p>
+<p><strong>Engenheiro e Arquiteto de Software Júnior Full Stack</strong><br /><img src="https://img.shields.io/badge/Atual-2EA043?style=flat-square" alt="Atual" /></p>
 <ul>
 <li>Desenvolvimento e manutenção de sistemas internos e produtos</li>
 <li>Front-End com React e Next.js, Back-End, APIs e integrações</li>
